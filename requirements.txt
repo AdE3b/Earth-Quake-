@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+matplotlib
+basemap
+keras
+scikit-learn
+tensorflow
